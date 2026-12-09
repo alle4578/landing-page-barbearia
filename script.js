@@ -33,7 +33,7 @@ form.addEventListener("submit", (event) => {
     return;
   }
 
-  if (WHATSAPP_NUMBER === "5511991814185") {
+  if (WHATSAPP_NUMBER === "5511999999999") {
     alert("Este é um número demonstrativo. Para testar o agendamento, substitua WHATSAPP_NUMBER no arquivo script.js pelo WhatsApp real da barbearia.");
     return;
   }
